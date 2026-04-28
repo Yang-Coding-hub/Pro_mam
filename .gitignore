@@ -1,0 +1,57 @@
+# 模型权重文件
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# 数据集 (jsonl, csv, json 等数据文件)
+*.jsonl
+*.csv
+# 但保留代码中可能需要的少量配置文件，可以例外处理：
+!data_pipeline/confs/*.jsonl
+
+# 训练检查点
+training/checkpoints/
+
+# 原始数据与中间数据
+data_pipeline/raw_data/
+data_pipeline/final_soft_labeled_data.jsonl
+data_pipeline/train_soft_labels.jsonl
+data_pipeline/val_soft_labels.jsonl
+
+# 大型模型文件夹
+model/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+env/
+.venv/
+Pro_ject/
+mamba_env/
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 其他大文件
+*.tar.gz
+*.zip
+*.rar
+
+# Jupyter 检查点
+.ipynb_checkpoints/
+
+# 日志
+*.log
+wandb/
+
+# 备份文件
+*.bak
